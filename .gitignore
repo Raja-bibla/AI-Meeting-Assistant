@@ -1,0 +1,18 @@
+.venv/
+.env
+
+
+__pycache__/
+chroma_db/  # Or whatever folder your vector store is saved in.idea/
+.DS_Store
+__pycache__/
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+.ipynb_checkpoints/
+*.pyc
+.streamlit/secrets.toml
+chroma_db/
+*.pem
