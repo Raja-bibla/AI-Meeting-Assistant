@@ -16,3 +16,8 @@ venv/
 .streamlit/secrets.toml
 chroma_db/
 *.pem
+
+vector_db/
+downloades/
+*_converted.wav
+*_chunk_*.wav
